@@ -35,7 +35,7 @@ export const sectors = [
   { name: "Commercial Buildings", desc: "Headquarters and iconic offices for banks and insurers.", img: asset("/images/projects/cba.jpg") },
   { name: "Government Institutions", desc: "Ministries, authorities and civic landmarks.", img: asset("/images/projects/public-prosecution.jpg") },
   { name: "Educational Institutions", desc: "Universities, colleges and international schools.", img: asset("/images/projects/cheltenham.jpg") },
-  { name: "Defense & Police", desc: "Secure campuses and specialist facilities.", img: asset("/images/projects/forensic-lab.jpg") },
+  { name: "Defence & Police", desc: "Secure campuses and specialist facilities.", img: asset("/images/projects/forensic-lab.jpg") },
   { name: "Sports Facilities", desc: "Stadiums, Olympic pools and multi-purpose halls.", img: asset("/images/projects/al-maskaan.jpg") },
   { name: "Residential Complexes", desc: "Villages, towers and 1,000-unit communities.", img: asset("/images/projects/hai-al-naseem.jpg") },
   { name: "Tourism & Hospitality", desc: "Hotels, restaurants and leisure destinations.", img: asset("/images/projects/aloft.jpg") },
@@ -87,7 +87,7 @@ export const expertise = [
     points: [
       "Over 150 MVA generation capacity commissioned",
       "Over 350 MVA transformer capacity commissioned",
-      "300+ km of 11KV transmission lines delivered",
+      "300+ km of 11 kV transmission lines delivered",
       "Tier IV data centre to Uptime Institute standards",
       "Building automation, security & ELV systems",
     ],
@@ -101,7 +101,7 @@ export const expertise = [
     imgPos: "center",
     points: [
       "District cooling — 12,000 TR capacity delivered",
-      "Chillers — 20,000 TR capacity, peak unit 450 Ton",
+      "Chillers — 20,000 TR capacity, peak unit 450 TR",
       "Automated firefighting with FM-200 gaseous systems",
       "Fuel storage to 200,000 litres with automated fire release",
       "Complete public health services & utilities",
@@ -117,7 +117,7 @@ export const expertise = [
     points: [
       // 25 km, not 24: the name wall calls the same line "2.2 m × 25 km", and
       // the company claims only one largest-pipeline-in-the-country.
-      "Largest pipeline in the country — 2.2 m dia over 25 km",
+      "Largest pipeline in the country — 2.2 m diameter over 25 km",
       "Asphalt roads — 2 million sqm annual capacity",
       "HV & LV power cabling up to 450 km annually",
       "300 km of HDPE fire & water networks annually",
@@ -136,17 +136,17 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { sector: "Commercial", name: "Ahli Bank Corporate HQ", place: "Wattayah, Muscat", img: asset("/images/projects/ahli-bank.jpg"), desc: "Structural glazing, designed aluminium mashrabiya and a glass atrium — delivered live around an operating headquarters.", specs: ["Built around the live operating HQ with specialist shoring", "Structural glazing, spider glazing & designed glass atrium", "Radiant floor cooling over 800 m² with DOAS trench ducting", "2 × 350 TR air-cooled screw chillers", "Specialized epoxy floor system for the MLCP car park"] },
-  { sector: "IT & Data Centres", name: "Central Bank of Oman", place: "Muscat", img: asset("/images/projects/central-bank.jpg"), desc: "One-metre-thick vault walls, 15 MW dual-redundant power and 2,000-ton cooling for the nation's most secure facility.", specs: ["1 m thick concrete currency-vault walls, 400-tonne dead load", "5.5 m floor-to-floor with 1 m HD raised flooring", "15 MW dual-redundant power supply", "4 × 1,100 KVA UPS — 15-minute full-facility backup", "AWACS early detection + FM-200 fire suppression"] },
+  { sector: "Commercial", name: "Ahli Bank Corporate HQ", place: "Wattayah, Muscat", img: asset("/images/projects/ahli-bank.jpg"), desc: "Structural glazing, designed aluminium mashrabiya and a glass atrium — delivered live around an operating headquarters.", specs: ["Built around the live operating HQ with specialist shoring", "Structural glazing, spider glazing & designed glass atrium", "Radiant floor cooling over 800 m² with DOAS trench ducting", "2 × 350 TR air-cooled screw chillers", "Specialised epoxy floor system for the MLCP car park"] },
+  { sector: "IT & Data Centres", name: "Central Bank of Oman", place: "Muscat", img: asset("/images/projects/central-bank.jpg"), desc: "One-metre-thick vault walls, 15 MW dual-redundant power and 2,000-ton cooling for the nation's most secure facility.", specs: ["1 m thick concrete currency-vault walls, 400-tonne dead load", "5.5 m floor-to-floor with 1 m HD raised flooring", "15 MW dual-redundant power supply", "4 × 1,100 kVA UPS — 15-minute full-facility backup", "AWACS early detection + FM-200 fire suppression"] },
   { sector: "Residential", name: "SUROUH — Hai Al Naseem", place: "Barka", img: asset("/images/projects/hai-al-naseem.jpg"), desc: "Oman's pilot PPP housing development — 1,051 residences balancing nature, tradition and modern living.", specs: ["1,051 apartments, villas, twin villas & townhouses", "460,000 sqm Rapid Wall + 160,000 sqm hollow-core slab", "27 substations, solar-powered street lighting", "100,000 sqm pavements & 80,000 sqm landscaping", "OMR 100 million — Ministry of Housing PPP pilot"] },
   { sector: "Education", name: "Cheltenham International School", place: "Russail, Muscat", img: asset("/images/projects/cheltenham.jpg"), desc: "International-standard campus for 1,400 students — Islamic arches, mashrabiya and a 25 m pool.", specs: ["1,400 students, 200 staff, 62 classrooms", "Amphitheatre, 25 m pool & multipurpose courts", "Omani marble, timber flooring & GRC cladding", "Islamic arches with aluminium mashrabiya", "Full building management system"] },
   { sector: "Government", name: "Ministry of Higher Education", place: "Muscat", img: asset("/images/projects/mohe.jpg"), desc: "Among the most luxurious government buildings — 4 MW power, 960-ton cooling, a stunning façade.", specs: ["Among Oman's most luxurious government buildings", "4 MW power capacity", "960-tonne cooling", "Signature façade & interiors"] },
-  { sector: "Government", name: "Public Authority for Craft Industries", place: "Muscat", img: asset("/images/projects/paci.jpg"), desc: "A 16,000 sqm sculptured headquarters — a showcase of Omani culture and heritage.", specs: ["16,000 sqm sculptured HQ building", "A showcase of Omani culture & heritage", "400-tonne cooling, 3 MW power"] },
-  { sector: "Industrial", name: "Mazoon Dairy", place: "Al Sunaynah", img: asset("/images/projects/mazoon-dairy.jpg"), desc: "MEED Industrial Project of the Year — a 4 km × 4 km integrated dairy city for 7,500+ cows.", specs: ["MEED Industrial Project of the Year", "4 km × 4 km integrated dairy farm for 7,500+ cows", "7,000 MT structural steel, 70,000 sqm asphalt", "23 × 11 KV substations", "Cold storage to −25 °C with walk-on ceilings"] },
+  { sector: "Government", name: "Public Authority for Craft Industries", place: "Muscat", img: asset("/images/projects/paci.jpg"), desc: "A 16,000 sqm sculptured headquarters — a showcase of Omani culture and heritage.", specs: ["16,000 sqm sculptured HQ building", "A showcase of Omani culture & heritage", "400-ton cooling, 3 MW power"] },
+  { sector: "Industrial", name: "Mazoon Dairy", place: "Al Sunaynah", img: asset("/images/projects/mazoon-dairy.jpg"), desc: "MEED Industrial Project of the Year — a 4 km × 4 km integrated dairy city for 7,500+ cows.", specs: ["MEED Industrial Project of the Year", "4 km × 4 km integrated dairy farm for 7,500+ cows", "7,000 MT structural steel, 70,000 sqm asphalt", "23 × 11 kV substations", "Cold storage to −25 °C with walk-on ceilings"] },
   { sector: "Hospitality", name: "Aloft Hotel by Marriott", place: "Ghala, Muscat", img: asset("/images/projects/aloft.jpg"), desc: "Al Adrak's maiden hospitality investment — an international-brand hotel for the capital.", specs: ["Al Adrak's maiden hospitality investment", "Operated under an international Marriott brand", "Part of a 200-key hotel expansion programme"] },
-  { sector: "Education", name: "Buraimi University", place: "Al Buraimi", img: asset("/images/projects/buraimi-university.jpg"), desc: "A premier 20,000 sqm campus — administration, teaching and hostel blocks with a unique steel-web façade.", specs: ["Administration, teaching & hostel blocks — 20,000 sqm", "3 MW power, 800-tonne cooling", "Unique steel-web façade design", "Post-tension slabs for durability"] },
-  { sector: "IT & Data Centres", name: "Knowledge Oasis Oman 4", place: "Muscat", img: asset("/images/projects/kom4.jpg"), desc: "The technology hub of Oman — 40,000 sqm, a 5 MW power plant and 2,800-ton district cooling.", specs: ["Technology hub of Oman — 40,000 sqm", "Raft & post-tension design for cantilever structure", "2,800-tonne district cooling, 5 MW power plant", "100% raised-floor plug-and-play IT space"] },
-  { sector: "Defense & Police", name: "Forensic Laboratory — ROP", place: "As Sib, Muscat", img: asset("/images/projects/forensic-lab.jpg"), desc: "A state-of-the-art laboratory facility delivered for the Royal Oman Police.", specs: ["State-of-the-art forensic science laboratory", "Delivered for the Royal Oman Police", "Specialist lab services & security systems"] },
+  { sector: "Education", name: "Buraimi University", place: "Al Buraimi", img: asset("/images/projects/buraimi-university.jpg"), desc: "A premier 20,000 sqm campus — administration, teaching and hostel blocks with a unique steel-web façade.", specs: ["Administration, teaching & hostel blocks — 20,000 sqm", "3 MW power, 800-ton cooling", "Unique steel-web façade design", "Post-tension slabs for durability"] },
+  { sector: "IT & Data Centres", name: "Knowledge Oasis Oman 4", place: "Muscat", img: asset("/images/projects/kom4.jpg"), desc: "The technology hub of Oman — 40,000 sqm, a 5 MW power plant and 2,800-ton district cooling.", specs: ["Technology hub of Oman — 40,000 sqm", "Raft & post-tension design for cantilever structure", "2,800-ton district cooling, 5 MW power plant", "100% raised-floor plug-and-play IT space"] },
+  { sector: "Defence & Police", name: "Forensic Laboratory — ROP", place: "As Sib, Muscat", img: asset("/images/projects/forensic-lab.jpg"), desc: "A state-of-the-art laboratory facility delivered for the Royal Oman Police.", specs: ["State-of-the-art forensic science laboratory", "Delivered for the Royal Oman Police", "Specialist lab services & security systems"] },
 ];
 
 // Extended portfolio — real photos from the archive
@@ -163,9 +163,9 @@ export const moreProjects = [
   { sector: "Industrial", name: "ABAAD Warehouse", place: "Muscat", img: asset("/images/projects/abaad.jpg"), desc: "18,575 sqm of Twintec flooring, structural steel with sandwich-panel roofing and a 450 TR VRF cooling system." },
   { sector: "Hospitality", name: "La Mer", place: "Muscat", img: asset("/images/projects/lamer.jpg"), desc: "A luxurious restaurant seating 200, with a five-star kitchen built to serve 500 guests." },
   { sector: "Government", name: "Wet Laboratory", place: "Muscat", img: asset("/images/projects/wet-lab.jpg"), desc: "A specialised laboratory facility delivered for the Government of Oman to international standards." },
-  { sector: "Defense & Police", name: "Royal Oman Police Facility", place: "Muscat", img: asset("/images/projects/rop.jpg"), desc: "A secure operational campus delivered for the Royal Oman Police." },
+  { sector: "Defence & Police", name: "Royal Oman Police Facility", place: "Muscat", img: asset("/images/projects/rop.jpg"), desc: "A secure operational campus delivered for the Royal Oman Police." },
   { sector: "Residential", name: "Private Villa", place: "Al Khoudh, Seeb", img: asset("/images/projects/villa-seeb.jpg"), desc: "A three-storey VVIP residence — high-end finishes throughout, with sauna, home theatre and pool." },
-  { sector: "Industrial", name: "Central Processing Plant — Mazoon Dairy", place: "Al Sunaynah", img: asset("/images/projects/mdp-cpp.jpg"), desc: "Process utilities, storage and 1,000 KVA substations serving Oman's national dairy city." },
+  { sector: "Industrial", name: "Central Processing Plant — Mazoon Dairy", place: "Al Sunaynah", img: asset("/images/projects/mdp-cpp.jpg"), desc: "Process utilities, storage and 1,000 kVA substations serving Oman's national dairy city." },
   { sector: "Commercial", name: "Office, Warehouse & Accommodation", place: "Halban, Muscat", img: asset("/images/head-office.jpg"), desc: "Al Adrak's own integrated campus — head office, central warehouse, factories and staff accommodation." },
   { sector: "International", name: "Ellington House 3 & 4", place: "Dubai, UAE", img: asset("/images/projects/dubai-ellington.jpg"), desc: "Luxury residences under development in Dubai — Al Adrak's flagship UAE venture with Ellington Properties." },
 ];
@@ -178,7 +178,7 @@ export const projectNames = [
   "Olympic Indoor Pool, Nizwa", "Ministry of Sports Facilities", "Buraimi Border Roundabout",
   "Military Technological College", "Police Station Complex, Duqm",
   "ROP Regional Headquarters, Sur", "Environment & Climate Affairs Building",
-  "Villas at Al Qurm", "Aqua Culture Centre",
+  "Villas at Al Qurm", "Aquaculture Centre",
 ];
 
 export const facilities = [
@@ -254,7 +254,7 @@ export const facilityGallery: Record<string, ShopFloorMedia[]> = {
     { type: "img", src: asset("/images/facilities/gallery/joinery-and-carpentry-8.jpg"), label: "Sliding table saw in operation", facility: "Joinery & Carpentry" },
   ],
   "Aluminium & Glazing": [
-    { type: "img", src: asset("/images/facilities/gallery/aluminium-and-glazing-1.jpg"), label: "Wide view of the aluminium fabrication hall working", facility: "Aluminium & Glazing" },
+    { type: "img", src: asset("/images/facilities/gallery/aluminium-and-glazing-1.jpg"), label: "Wide view of the aluminium fabrication hall at work", facility: "Aluminium & Glazing" },
     { type: "img", src: asset("/images/facilities/gallery/aluminium-and-glazing-2.jpg"), label: "Wide view of the aluminium assembly floor", facility: "Aluminium & Glazing" },
     { type: "img", src: asset("/images/facilities/gallery/aluminium-and-glazing-3.jpg"), label: "Assembling aluminium window frames beside stacked glass", facility: "Aluminium & Glazing" },
     { type: "img", src: asset("/images/facilities/gallery/aluminium-and-glazing-4.jpg"), label: "Aerial view of the AFW facility building and material yard", facility: "Aluminium & Glazing" },
@@ -285,7 +285,7 @@ export const facilityGallery: Record<string, ShopFloorMedia[]> = {
   ],
   "Duct Fabrication": [
     { type: "img", src: asset("/images/facilities/gallery/duct-fabrication-1.jpg"), label: "CNC cutting of duct sheet", facility: "Duct Fabrication" },
-    { type: "img", src: asset("/images/facilities/gallery/duct-fabrication-2.jpg"), label: "Galvanized duct forming", facility: "Duct Fabrication" },
+    { type: "img", src: asset("/images/facilities/gallery/duct-fabrication-2.jpg"), label: "Galvanised duct forming", facility: "Duct Fabrication" },
     { type: "img", src: asset("/images/facilities/gallery/duct-fabrication-3.jpg"), label: "CNC plasma cutting galvanised sheet from coil", facility: "Duct Fabrication" },
     { type: "img", src: asset("/images/facilities/gallery/duct-fabrication-4.jpg"), label: "Rows of finished duct sections awaiting dispatch", facility: "Duct Fabrication" },
     { type: "img", src: asset("/images/facilities/gallery/duct-fabrication-5.jpg"), label: "Wide view of the duct fabrication shop floor", facility: "Duct Fabrication" },
@@ -310,7 +310,7 @@ export const facilityGallery: Record<string, ShopFloorMedia[]> = {
   "Crusher & Quarries": [
     { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-1.jpg"), label: "Wide view of the whole crushing plant", facility: "Crusher & Quarries" },
     { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-2.jpg"), label: "Wheel loader working aggregate stockpiles below crushing plant", facility: "Crusher & Quarries" },
-    { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-3.jpg"), label: "Wide view of the crushing plant working", facility: "Crusher & Quarries" },
+    { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-3.jpg"), label: "Wide view of the crushing plant at work", facility: "Crusher & Quarries" },
     { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-4.jpg"), label: "Conveyor lines running across the crushing plant", facility: "Crusher & Quarries" },
     { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-5.jpg"), label: "Panorama of the crushing plant and stockpiles", facility: "Crusher & Quarries" },
     { type: "img", src: asset("/images/facilities/gallery/crusher-and-quarries-6.jpg"), label: "Crushing plant set among the quarry hills", facility: "Crusher & Quarries" },
@@ -348,7 +348,7 @@ export const leadership = {
     img: asset("/images/team/founder.jpg"),
     quote:
       "Our dream is to be the best company in the Sultanate — not in terms of profits or volumes, but in terms of ethics and values.",
-    bio: "B.Tech Civil Engineering · Ph.D in Business Administration. Founded Al Adrak in 1986 and built it into Oman's No. 1 construction company.",
+    bio: "B.Tech in Civil Engineering · Ph.D. in Business Administration. Founded Al Adrak in 1986 and built it into Oman's No. 1 construction company.",
     /**
      * Condensed from the company's own profile of the founder. Two things in
      * that document are deliberately NOT carried over:
@@ -409,7 +409,7 @@ export const leadership = {
     { name: "Kausthubh Rai", role: "General Manager — QA/QC & Training", img: asset("/images/team/roster/kausthubh.jpg") },
     { name: "Gnanasekaran Thangavelu", role: "General Manager — Production & PT", img: asset("/images/team/roster/gnanasekaran.jpg") },
     { name: "Adv. Farah Mukhtar", role: "Deputy General Manager — Contracts & Claims", img: asset("/images/team/roster/farah.jpg") },
-    { name: "Hauriya Al Balushi", role: "Chief Communication Officer", img: asset("/images/team/roster/huriya.jpeg") },
+    { name: "Hauriya Al Balushi", role: "Chief Communications Officer", img: asset("/images/team/roster/huriya.jpeg") },
     { name: "Nauf Al Bulushi", role: "Deputy General Manager — Projects", img: asset("/images/team/roster/nauf.jpg") },
     { name: "Amani Said Humaid Masoud Al Ofi", role: "Deputy General Manager — Finance & Accounts, Real Estate", img: asset("/images/team/roster/amani-al-ofi.jpg") },
     { name: "Vinod PV Pillai", role: "Assistant General Manager — IT", img: asset("/images/team/roster/vinod.jpg") },
@@ -422,14 +422,14 @@ export const leadership = {
 export const headOffice = {
   title: "One team. One vision.",
   location: "Halban, just off the Muscat Expressway",
-  body: "Project management, planning and progress monitoring, design development, CAD, training, IT, finance, integrated facility management, procurement and logistics — all centrally controlled from the Head Office in coordination with every remote site. With multiple projects under execution across Oman and the region, Al Adrak's centralized management systems ensure the same values are delivered everywhere.",
+  body: "Project management, planning and progress monitoring, design development, CAD, training, IT, finance, integrated facility management, procurement and logistics — all centrally controlled from the Head Office in coordination with every remote site. With multiple projects under execution across Oman and the region, Al Adrak's centralised management systems ensure the same values are delivered everywhere.",
   img: asset("/images/head-office.jpg"),
   img2: asset("/images/head-office-3.jpg"),
 };
 
 export const excellence = [
-  { title: "Health, Safety & Environment", desc: "A dedicated HSE team runs inspections and on-site reviews — the safety of people is priority number one." },
-  { title: "Rooted in the Community", desc: "A wholly Omani-owned company — recruiting and training local talent, patronising Omani SMEs and donating to local causes." },
+  { title: "Health, Safety & Environment", desc: "A dedicated HSE team runs inspections and on-site reviews — the safety of people is the number-one priority." },
+  { title: "Rooted in the Community", desc: "A wholly Omani-owned company — recruiting and training local talent, supporting Omani SMEs and donating to local causes." },
   { title: "Human Resource Development", desc: "Training programmes that attract young Omanis to rewarding careers across the group." },
   { title: "Men at Work", desc: "Worker accommodation, air-conditioned mess halls and industrial kitchens — comparable with the best in the industry." },
   { title: "Facilities Management", desc: "Integrated multi-site FM services backed by strong technical capability and market-leading compliance." },
@@ -440,9 +440,9 @@ export const certifications = ["ISO 9001", "ISO 14001", "ISO 45001", "Excellent 
 
 // Certificates — click to view the full TÜV NORD scan
 export const certificates = [
-  { name: "ISO 9001 : 2015", scope: "Quality Management", img: asset("/images/awards/cert-iso-9001.jpg") },
-  { name: "ISO 14001 : 2015", scope: "Environmental Management", img: asset("/images/awards/cert-iso-14001.jpg") },
-  { name: "ISO 45001 : 2018", scope: "Health & Safety Management", img: asset("/images/awards/cert-iso-45001.jpg") },
+  { name: "ISO 9001:2015", scope: "Quality Management", img: asset("/images/awards/cert-iso-9001.jpg") },
+  { name: "ISO 14001:2015", scope: "Environmental Management", img: asset("/images/awards/cert-iso-14001.jpg") },
+  { name: "ISO 45001:2018", scope: "Health & Safety Management", img: asset("/images/awards/cert-iso-45001.jpg") },
 ];
 
 export const awards = [
@@ -596,7 +596,7 @@ export const groupCompanies: GroupCompany[] = [
 ];
 
 export const clients = [
-  "Central Bank of Oman", "Royal Oman Police", "Ministry of Defense", "Ministry of Health",
+  "Central Bank of Oman", "Royal Oman Police", "Ministry of Defence", "Ministry of Health",
   "Ministry of Higher Education", "Ahli Bank", "Haya Water", "Sultan Qaboos University",
   "Mazoon Dairy", "Renaissance", "Oman Refinery Co.", "Saud Bahwan Group",
   "Suhail Bahwan Group", "Zubair Corporation", "Madayn", "Ministry of Housing & Urban Planning",
@@ -608,7 +608,7 @@ export const clientele = [
   {
     group: "Government & Public Sector",
     names: [
-      "Government of Oman", "Ministry of Defense", "Ministry of Health", "Ministry of Higher Education",
+      "Government of Oman", "Ministry of Defence", "Ministry of Health", "Ministry of Higher Education",
       "Ministry of Education", "Ministry of Justice", "Ministry of Foreign Affairs", "Ministry of Manpower",
       "Ministry of Housing & Urban Planning", "Ministry of Agriculture & Fisheries",
       "Ministry of Environment & Climate Affairs", "Ministry of Social Development",
@@ -773,7 +773,7 @@ export const hse = {
     ],
   },
   title: "Everyone goes home the way they arrived",
-  lead: "Safety is an absolute core value at Al Adrak — integrated into every phase of the construction lifecycle, from mobilization to handover. We safeguard our workforce, trade contractors, project partners and surrounding communities on one uncompromising principle: all site incidents are preventable.",
+  lead: "Safety is an absolute core value at Al Adrak — integrated into every phase of the construction lifecycle, from mobilisation to handover. We safeguard our workforce, trade contractors, project partners and surrounding communities on one uncompromising principle: all site incidents are preventable.",
   /** verbatim from the corporate profile's Training & Development section */
   trainingQuote:
     "Al Adrak recognizes that in a rapidly changing world, being in tune with the latest technology and skills is the only way to success. We have ensured that our employees have access to the best training facilities to equip them to deliver their best. In-house training facilities cater to the staff with the best teachers and learning environment.",
@@ -790,7 +790,7 @@ export const hse = {
   pillars: [
     { no: "01", title: "Induction before the first shift", desc: "Every worker and every subcontractor is inducted before they set foot on a site — the hazards of that specific project, the rules that apply, and who to stop work with." },
     { no: "02", title: "Weekly toolbox talks", desc: "A briefing at the workface every week, on the work actually in hand — the hazards of the current stage, what changed since the last talk, and what to watch for in the days ahead." },
-    { no: "03", title: "Working at height", desc: "A purpose-built scaffold rig on the campus, so erecting, inspecting and working from a scaffold is practised on the ground before it is done at height." },
+    { no: "03", title: "Working at height", desc: "A purpose-built scaffold rig on the campus, so erecting, inspecting and working from a scaffold are practised on the ground before it is done at height." },
     { no: "04", title: "Personal protective equipment", desc: "PPE is issued, fitted and checked — the training centre's equipment wall shows exactly what is required for each trade, and what good condition looks like." },
     { no: "05", title: "Emergency response", desc: "Fire drills, extinguisher handling and first-aid training, so the response to an incident is practised rather than improvised." },
     { no: "06", title: "Environmental care", desc: "Waste segregation, dust and noise control, and protection of the ground and water around every site — the commitments behind the ISO 14001 certification." },
@@ -830,7 +830,7 @@ export const hse = {
   culture: {
     img: asset("/images/hse/hse-leadership.jpg"),
     imgAlt: "A supervisor in a white helmet working the machine alongside the man operating it",
-    intro: "Our safety framework engages every tier of the organization — senior project leadership, site incharges and trade supervisors, and the frontline workforce — under an Incident and Injury-Free (IIF) commitment that leadership drives in person.",
+    intro: "Our safety framework engages every tier of the organisation — senior project leadership, site in-charges and trade supervisors, and the frontline workforce — under an Incident and Injury-Free (IIF) commitment that leadership drives in person.",
     note: "The distinction is not a formality. A rule that arrives as a circular gets complied with; a rule that arrives with the person who set it gets believed. The four structures below are simply where that contact is made — in the committee room, on the monthly walk, and in the work zone itself.",
     items: [
       { title: "Executive engagement", desc: "Senior management participate directly in site safety walks, high-risk work reviews and safety leadership workshops — the IIF commitment is led from the top, not delegated." },
@@ -843,7 +843,7 @@ export const hse = {
   operations: {
     img: asset("/images/hse/hse-controls.jpg"),
     imgAlt: "A CNC router running with its dust extraction — the control is part of the machine",
-    intro: "Safety controls are embedded directly into site execution strategy, method statements (RAMS) and daily workflows — hazard identification tools, a strengthened high-risk Permit to Work system, and specialized programs for the work that can hurt people.",
+    intro: "Safety controls are embedded directly into site execution strategy, method statements (RAMS) and daily workflows — hazard identification tools, a strengthened high-risk Permit to Work system, and specialised programmes for the work that can hurt people.",
     highRisk: ["Work at height", "Heavy & critical lifting", "Deep excavation & trenching", "Confined space entry", "Electrical safety", "Hot works", "Temporary works stability"],
     items: [
       { title: "Permit to Work (PTW)", desc: "Strict physical permit verification for all hot work, electrical isolation (LOTO), deep digging and overhead crane lifts — before work commences, not after." },
@@ -861,7 +861,7 @@ export const hse = {
       "Do not smoke outside designated smoking areas",
       "Work with a valid work permit",
       "Protect yourself against a fall when working at height",
-      "Obtain authorization before overriding or disabling safety-critical equipment",
+      "Obtain authorisation before overriding or disabling safety-critical equipment",
       "Wear your seat belt",
       "Conduct gas tests when required",
     ],
@@ -869,7 +869,7 @@ export const hse = {
 
   trainingExtras: [
     { title: "Multilingual delivery", desc: "Inductions and critical-risk modules run in the languages the workforce actually speaks — Hindi, Urdu, Bengali, Malayalam and English." },
-    { title: "Learning & HSE tracking portal", desc: "Supervisors and project managers track mandatory certifications, refreshers and site clearance status on a centralized portal." },
+    { title: "Learning & HSE tracking portal", desc: "Supervisors and project managers track mandatory certifications, refreshers and site clearance status on a centralised portal." },
     { title: "Practical field modules", desc: "Working safely at heights, scaffolding inspection and usage, rigging and slinging, defensive driving for heavy plant operators, mock drills and emergency response." },
   ],
 
@@ -883,11 +883,11 @@ export const hse = {
     bandKicker: "Everyone on site",
     bandTitle: "One system, whoever the employer",
     bandLine: "Al Adrak's own crews and the trade partners working alongside them answer to a single HSE management system and a single medical standard. The two columns below are how that is enforced — before anyone is mobilised, and for as long as they stay on site.",
-    intro: "Specialized trade partners perform significant volumes of site execution, so every subcontractor is integrated completely into the Al Adrak HSE management system — same rules, same training, same boundaries. A trade contractor on an Al Adrak site is held to the standard the company holds itself to, and is inducted, evaluated and monitored the same way.",
+    intro: "Specialised trade partners perform significant volumes of site execution, so every subcontractor is integrated completely into the Al Adrak HSE management system — same rules, same training, same boundaries. A trade contractor on an Al Adrak site is held to the standard the company holds itself to, and is inducted, evaluated and monitored the same way.",
     items: [
       { title: "Pre-qualification & onboarding", desc: "Strict pre-qualification on historical HSE performance, safety management capability and equipment maintenance records." },
       { title: "Heat stress management", desc: "Thermal Work Limit monitoring and structured summer protocols — work-rest regimes, shaded break areas and hydration stations — enforced across all trades." },
-      { title: "Mandatory verification", desc: "No subcontractor craftsman sets foot on site without the Al Adrak HSE induction and a Life Saving Rules evaluation." },
+      { title: "Mandatory verification", desc: "No subcontractor craftsman sets foot on site without the Al Adrak HSE induction and a Life-Saving Rules evaluation." },
     ],
   },
 
@@ -940,7 +940,7 @@ export const careers = [
   {
     role: "Master Planner",
     exp: "8+ years",
-    qual: "Graduation / Post-Graduation in Urban Design with an architectural background",
+    qual: "Graduate or postgraduate degree in Urban Design, with an architectural background",
     desc: "Work on large-scale urban design and master-planning projects of varying complexity, from idea to detailed design — residential, mixed-use and urban regeneration.",
   },
   {

@@ -13,7 +13,7 @@ import { asset } from "@/lib/asset";
 const LOGO: Record<string, string> = {
   "Central Bank of Oman": "central-bank-of-oman",
   "Royal Oman Police": "royal-oman-police",
-  "Ministry of Defense": "ministry-of-defense",
+  "Ministry of Defence": "ministry-of-defense",
   "Ministry of Health": "ministry-of-health",
   "Ministry of Higher Education": "ministry-of-higher-education",
   "Ahli Bank": "ahli-bank",

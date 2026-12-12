@@ -39,7 +39,7 @@ const MILESTONES = [
      MILESTONES.length, so nothing else needs adjusting; the original is still
      staged in scripts/.src-timeline/ if a decision is ever made about him. */
   { year: "1995", img: asset("/images/timeline/era-1995-infrastructure.jpg"), text: "Diversification into mechanical, electrical and infrastructural engineering—laying the foundation for full EPC capabilities." },
-  { year: "2000", img: asset("/images/projects/rop.jpg"), text: "Recognized as an established Omani contractor with a growing portfolio of government and institutional projects." },
+  { year: "2000", img: asset("/images/projects/rop.jpg"), text: "Recognised as an established Omani contractor with a growing portfolio of government and institutional projects." },
   { year: "2003", img: asset("/images/awards/cert-iso-9001.jpg"), text: "Commitment to quality and HSE: ISO 9001, and later ISO 14001 and OHSAS 18001, become part of the Adrak way of life." },
   { year: "2006", img: asset("/images/projects/mohe.jpg"), text: "Major landmark projects take shape—strengthening our reputation in commercial, government and infrastructure sectors." },
   /* 2008 previously used a modern drone shot — anachronistic for a
@@ -48,7 +48,7 @@ const MILESTONES = [
      shows the workforce in Al Adrak yellow on the scaffolding. */
   { year: "2008", img: asset("/images/timeline/era-2008-landmark.jpg"), text: "Navigating the global financial crisis while deepening EPC and project management capabilities for the long term." },
   { year: "2010", img: asset("/images/timeline/era-2010-courthouse.jpg"), text: "Delivery of flagship projects including institutional and commercial buildings that define Oman’s built environment." },
-  { year: "2013", img: asset("/images/projects/kom4.jpg"), text: "Regional ambition: laying the groundwork for expansion across the Middle East and the Indian Subcontinent." },
+  { year: "2013", img: asset("/images/projects/kom4.jpg"), text: "Regional ambition: laying the groundwork for expansion across the Middle East and the Indian subcontinent." },
   { year: "2015", img: asset("/images/blog/dr-thomas-alexander-receiving-the-achievement-aw.jpg"), text: "Dr. Thomas Alexander receives Omani citizenship in recognition of his contributions to nation-building and the construction industry." },
   { year: "2017", img: asset("/images/timeline/m-2017-key-handover.jpg"), text: "Group diversification: Adrak Developers, hospitality and real estate ventures extend the Al Adrak footprint." },
   /* ---- the modern chapter -------------------------------------------------
@@ -60,13 +60,13 @@ const MILESTONES = [
      source is replaced.
      ---------------------------------------------------------------------- */
   { year: "2019", img: asset("/images/timeline/m-2019-forbes.jpg"), text: "Forbes Middle East ranks Al Adrak among Oman’s Top 100 unlisted companies and the GCC Top 100—alongside the American British Business Award and the European Business Award." },
-  { year: "2020", img: asset("/images/timeline/m-2020-mazoon.jpg"), text: "Mazoon Dairy: a 16 sq.km greenfield development completed in a record 18 months, and Oman’s National Winner for Industrial Project of the Year at the MEED Projects Awards." },
+  { year: "2020", img: asset("/images/timeline/m-2020-mazoon.jpg"), text: "Mazoon Dairy: a 16 sq km greenfield development completed in a record 18 months, and Oman’s national winner for Industrial Project of the Year at the MEED Projects Awards." },
   /* The badge in this plate reads “2020” — that is the edition name. The 6th
      edition was conferred on 21.02.2021 because the ceremony was held over and
      run virtually through the pandemic, so the milestone sits in 2021. */
   { year: "2021", img: asset("/images/timeline/m-2021-golden.jpg"), text: "Dr. Thomas Alexander is honoured with the Golden Achievement Award, Dubai—the 6th edition, conferred in February 2021." },
   { year: "2022", img: asset("/images/timeline/m-2022-adrak-developers.jpg"), text: "Recognition Award for Adrak Developers—presented by H.H. Sayyid Marwan bin Turki Al Said at the Muscat Real Estate Development Forum, for enhancing and supporting the sustainable growth of Oman Vision 2040." },
-  { year: "2023", img: asset("/images/timeline/m-2023-dossier.jpg"), text: "Dossier Construction Awards 2023—two wins in one night: Dr. Thomas Alexander named Iconic Business Leader of the Year, and Hai Al Naseem takes Best Real Estate Project, Residential." },
+  { year: "2023", img: asset("/images/timeline/m-2023-dossier.jpg"), text: "Dossier Construction Awards 2023—two wins in one night: Dr. Thomas Alexander is named Iconic Business Leader of the Year, and Hai Al Naseem takes Best Real Estate Project, Residential." },
   { year: "2024", img: asset("/images/timeline/m-2024-sultan-haitham-city.jpg"), text: "Sultan Haitham City: Adrak Developers signs with the Ministry of Housing & Urban Planning for Neighbourhood 12 D—339 residences across 56,166 sqm, an investment of OMR 38.7 million." },
   { year: "2025", img: asset("/images/timeline/m-2025-thumrait.jpg"), text: "A usufruct agreement is signed for a Moringa tree cultivation project in the Wilayat of Thumrait, Dhofar Governorate. Spanning 10.5 million square metres and representing an investment exceeding OMR 5.3 million, it aims to enhance food security and develop value chains and production related to manufacturing and export." },
   { year: "2026", img: asset("/images/timeline/m-2026-gems.jpg"), text: `GEMS School Management and Adrak Developers partner to establish a landmark international school at Hai Al Naseem, Barka—opening September 2027 for 1,600 pupils. ${years()} years on, we are still building Oman’s future.` },

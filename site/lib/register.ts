@@ -107,7 +107,7 @@ export const currentPortfolio: RegisterProject[] = [
     sector: "Hospitality",
     img: asset("/images/register/dbk.jpg"),
     blurb: "A 121-key coastal resort — 51 rooms, 46 chalets and 24 villas, to be operated by Anantara.",
-    desc: "A luxury coastal hospitality destination set within the dramatic landscape of Bandar Al Khairan. The 121-key resort extends across approximately 23,803 m² and comprises 51 guest rooms, 46 chalets and 24 villas overlooking the Gulf of Oman. Designed to harmonize with the surrounding mountains and coastline, the development combines premium accommodation with a distinctive resort setting. The property is planned to be operated by Anantara, reinforcing its positioning as a high-end tourism and lifestyle destination.",
+    desc: "A luxury coastal hospitality destination set within the dramatic landscape of Bandar Al Khairan. The 121-key resort extends across approximately 23,803 m² and comprises 51 guest rooms, 46 chalets and 24 villas overlooking the Gulf of Oman. Designed to harmonise with the surrounding mountains and coastline, the development combines premium accommodation with a distinctive resort setting. The property is planned to be operated by Anantara, reinforcing its positioning as a high-end tourism and lifestyle destination.",
   },
   {
     code: "P.400 CSD",
@@ -116,7 +116,7 @@ export const currentPortfolio: RegisterProject[] = [
     sector: "Commercial",
     img: asset("/images/register/plate-csd.jpg"),
     blurb: "A modern commercial and services building in Azaiba — glazed façades, landscaped grounds.",
-    desc: "A contemporary commercial and services development strategically located in Azaiba, one of Muscat’s well-established urban districts. The project is characterized by modern architecture, extensive glazed façades, landscaped external areas and contemporary internal spaces. Designed to provide a high-quality business and service environment, the development combines functionality with a strong architectural identity. Its location and design position it as a modern addition to Muscat’s commercial landscape.",
+    desc: "A contemporary commercial and services development strategically located in Azaiba, one of Muscat’s well-established urban districts. The project is characterised by modern architecture, extensive glazed façades, landscaped external areas and contemporary internal spaces. Designed to provide a high-quality business and service environment, the development combines functionality with a strong architectural identity. Its location and design position it as a modern addition to Muscat’s commercial landscape.",
   },
   {
     code: "P.402 IGA",
@@ -144,7 +144,7 @@ export const currentPortfolio: RegisterProject[] = [
     img: asset("/images/register/yrs.jpg"),
     wide: true,
     blurb: "An integrated residential community in Phase I of Sultan Haitham City.",
-    desc: "A major residential development forming part of Phase I of Sultan Haitham City, Oman’s flagship future urban destination. Yenaier Residences is envisioned as an integrated residential community characterized by contemporary architecture, landscaped public spaces and a well-connected urban environment. The masterplan presents a series of distinctive multi-storey residential buildings integrated with roads, green areas and community spaces. The development contributes to the vision of creating modern, sustainable and people-focused neighbourhoods within Sultan Haitham City.",
+    desc: "A major residential development forming part of Phase I of Sultan Haitham City, Oman’s flagship future urban destination. Yenaier Residences is envisioned as an integrated residential community characterised by contemporary architecture, landscaped public spaces and a well-connected urban environment. The masterplan presents a series of distinctive multi-storey residential buildings integrated with roads, green areas and community spaces. The development contributes to the vision of creating modern, sustainable and people-focused neighbourhoods within Sultan Haitham City.",
   },
   {
     code: "P.407 CRV",
@@ -162,7 +162,7 @@ export const currentPortfolio: RegisterProject[] = [
     sector: "Commercial",
     img: asset("/images/register/plate-kvf.jpg"),
     blurb: "Phase 2 of Khazaen's Fruit & Vegetable Central Market — wholesale trading and storage.",
-    desc: "A key commercial and logistics development within Khazaen Economic City, supporting Oman’s food trading and distribution sector. The project forms part of the expansion of the Fruit & Vegetable Central Market and contributes to the modernization of wholesale trading, storage and distribution activities. Strategically located within Khazaen, the development benefits from direct connectivity to Oman’s growing logistics network. The project supports greater efficiency, centralization and long-term capacity within the country’s food supply chain.",
+    desc: "A key commercial and logistics development within Khazaen Economic City, supporting Oman’s food trading and distribution sector. The project forms part of the expansion of the Fruit & Vegetable Central Market and contributes to the modernisation of wholesale trading, storage and distribution activities. Strategically located within Khazaen, the development benefits from direct connectivity to Oman’s growing logistics network. The project supports greater efficiency, centralisation and long-term capacity within the country’s food supply chain.",
   },
   {
     code: "P.409 AMD",
@@ -184,7 +184,7 @@ export const currentPortfolio: RegisterProject[] = [
   },
   {
     code: "P.413 EWN",
-    name: "Enabling Works — Neighborhoods & East Boulevard Extension",
+    name: "Enabling Works — Neighbourhoods & East Boulevard Extension",
     sector: "Infrastructure",
     img: asset("/images/register/plate-ewn.jpg"),
     blurb: "Enabling works for new neighbourhoods and the East Boulevard extension.",
@@ -193,10 +193,10 @@ export const currentPortfolio: RegisterProject[] = [
   {
     code: "P.414 WRO",
     name: "Wiam Residences",
-    place: "Neighborhoods 06C & 06D, Sultan Haitham City",
+    place: "Neighbourhoods 06C & 06D, Sultan Haitham City",
     sector: "Residential",
     img: asset("/images/register/plate-wro.jpg"),
     blurb: "Residential neighbourhoods 06C and 06D in Sultan Haitham City, Al Seeb.",
-    desc: "A residential development located within Neighborhoods 06C and 06D of Sultan Haitham City, Al Seeb. The project forms part of Oman’s flagship new-city development and contributes to the creation of integrated, modern and community-focused residential neighbourhoods. Wiam Residences is positioned within a wider urban environment that emphasizes connectivity, landscaped public spaces and quality of life. The development supports Sultan Haitham City’s vision of establishing a sustainable and contemporary model for future urban living.",
+    desc: "A residential development located within Neighbourhoods 06C and 06D of Sultan Haitham City, Al Seeb. The project forms part of Oman’s flagship new-city development and contributes to the creation of integrated, modern and community-focused residential neighbourhoods. Wiam Residences is positioned within a wider urban environment that emphasises connectivity, landscaped public spaces and quality of life. The development supports Sultan Haitham City’s vision of establishing a sustainable and contemporary model for future urban living.",
   },
 ];
