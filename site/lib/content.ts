@@ -28,7 +28,7 @@ export const vision =
 export const mission =
   "Building long-term relationships based on integrity, performance, value, and client satisfaction.";
 
-export const introStatement = `For over ${years()} years, Al Adrak has shaped the skyline of the Sultanate — a wholly Omani, integrated construction house delivering turnkey landmarks with one hundred percent in-house capability.`;
+export const introStatement = `For over ${years()} years, Al Adrak has shaped the skyline of the Sultanate — a wholly Omani-owned, integrated construction house delivering turnkey landmarks with one hundred percent in-house capability.`;
 
 export const sectors = [
   { name: "IT & Data Centres", desc: "Tier IV data centres and national technology hubs.", img: asset("/images/projects/central-bank.jpg") },
