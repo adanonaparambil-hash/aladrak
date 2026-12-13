@@ -85,7 +85,7 @@ export const UI = {
       facilities: "المنشآت",
       team: "الفريق",
       news: "الأخبار",
-      resources: "مصادر",
+      resources: "الموارد",
       careers: "الوظائف",
       careersNote: "الشواغر والعمل في الأدراك",
       hse: "الصحة والسلامة",

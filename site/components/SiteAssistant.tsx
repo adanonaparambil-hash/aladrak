@@ -124,7 +124,7 @@ export default function SiteAssistant() {
           hits,
           text: hits.length
             ? hits[0].entry.body
-            : locale === "ar" ? `لم أجد هذه المعلومة في الموقع. اتصل على ${site.phone} أو راسل ${site.email}، أو استخدم نموذج الاستفسار أدناه.` : `I could not find that on this site. For anything I do not cover, call ${site.phone} or email ${site.email} — or use the enquiry form below.`,
+            : locale === "ar" ? `لم أجد هذه المعلومة في الموقع. اتصل بنا على الرقم ${site.phone} أو راسل ${site.email}، أو استخدم نموذج الاستفسار أدناه.` : `I could not find that on this site. For anything I do not cover, call ${site.phone} or email ${site.email} — or use the enquiry form below.`,
         },
       ]);
       input.current?.focus();

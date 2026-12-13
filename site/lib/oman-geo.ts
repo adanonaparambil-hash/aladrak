@@ -154,7 +154,7 @@ export const MAP_PINS: MapPin[] = [
     "x": 543.8,
     "y": 863.2,
     "projects": [
-      "Regional Head Quarters at Hayma"
+      "Regional Headquarters at Hayma"
     ]
   },
   {
